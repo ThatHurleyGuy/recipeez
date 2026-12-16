@@ -4,12 +4,12 @@
     "config:recommended",
     ":timezone(America/Denver)"
   ],
-  "schedule": ["after 8pm on Monday"],
+  "schedule": ["* 18-23 * * 1", "* * * * 2,3"],
   "labels": ["dependencies"],
   "rangeStrategy": "bump",
   "lockFileMaintenance": {
     "enabled": true,
-    "schedule": ["after 8pm on Monday"]
+    "schedule": ["* 18-23 * * 1", "* * * * 2,3"]
   },
   "vulnerabilityAlerts": {
     "enabled": true,
