@@ -1,4 +1,4 @@
-FROM node:20.20.2-alpine AS base
+FROM node:26.15.0-alpine AS base
 
 FROM base AS deps
 RUN apk add --no-cache libc6-compat python3 make g++
